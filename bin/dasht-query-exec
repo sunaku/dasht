@@ -757,4 +757,4 @@ fi
 order="ORDER BY $topic COLLATE NOCASE"
 query="$query $where $group $order $limit ;"
 
-exec sqlite3 "$@" "$database" "$query"
+exec sqlite3 "$@" -separator ' = ' "$database" "$query"
